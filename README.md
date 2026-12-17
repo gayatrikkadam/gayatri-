@@ -1,2 +1,2 @@
-# gayatri-
+# gayatri kadam
 my first repository
